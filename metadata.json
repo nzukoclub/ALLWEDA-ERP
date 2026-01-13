@@ -1,0 +1,8 @@
+{
+  "name": "ALLWEDA IT ERP",
+  "description": "A comprehensive ERP system for IT Support companies, featuring ticket management, CRM, inventory tracking, financial reporting, and Gemini-powered diagnostic assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
